@@ -82,3 +82,26 @@ PERGUNTA DO USUÁRIO:
 INSTRUÇÃO:
 Analise os dados financeiros apresentados
 e forneça recomendações práticas e realistas.
+💬 Exemplo de Resposta do FinanIA
+
+Olá! 👋 Analisei suas informações financeiras.
+
+Sua renda mensal é de R$ 4.000,00, enquanto suas despesas somam R$ 3.100,00.
+
+Isso significa que você possui um saldo disponível estimado de R$ 900,00.
+
+🎯 Boa notícia: Sua meta de economizar R$ 500,00 por mês é viável com base nos valores apresentados.
+
+💡 Minha recomendação: Reserve R$ 500,00 assim que receber sua renda e acompanhe seus gastos durante o mês.
+
+Dessa forma, você ainda terá R$ 400,00 de margem financeira, considerando que não existam outras despesas ou compromissos.
+
+Podemos também analisar suas categorias de gastos para identificar novas oportunidades de economia.
+
+✅ Como o contexto é construído?
+O usuário envia uma pergunta.
+O FinanIA identifica quais informações são necessárias.
+O sistema consulta os arquivos CSV e JSON da pasta data.
+Os dados relevantes são organizados e validados.
+O contexto é enviado ao modelo de inteligência artificial.
+O agente gera uma resposta personalizada.
