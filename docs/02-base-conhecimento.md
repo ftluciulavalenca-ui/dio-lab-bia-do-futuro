@@ -20,7 +20,7 @@ Descreva se usou os arquivos da pasta `data`, por exemplo:
 
 > Você modificou ou expandiu os dados mockados? Descreva aqui.
 
-[Sua descrição aqui]
+Inicialmente, serão utilizados os dados disponibilizados no projeto, sem necessidade de expansão por datasets externos.
 
 ---
 
@@ -34,7 +34,7 @@ Descreva se usou os arquivos da pasta `data`, por exemplo:
 ### Como os dados são usados no prompt?
 > Os dados vão no system prompt? São consultados dinamicamente?
 
-[Sua descrição aqui]
+Os arquivos CSV e JSON serão carregados utilizando Python e Pandas. O agente consultará dinamicamente as informações relevantes para responder às solicitações dos usuários.
 
 ---
 
@@ -42,14 +42,43 @@ Descreva se usou os arquivos da pasta `data`, por exemplo:
 
 > Mostre um exemplo de como os dados são formatados para o agente.
 
-```
-Dados do Cliente:
-- Nome: João Silva
-- Perfil: Moderado
-- Saldo disponível: R$ 5.000
+AGENTE: FinanIA
+FUNÇÃO: Assistente Financeiro Inteligente
 
-Últimas transações:
-- 01/11: Supermercado - R$ 450
-- 03/11: Streaming - R$ 55
-...
-```
+PERSONALIDADE:
+Consultivo, educativo, proativo e confiável.
+
+OBJETIVO:
+Auxiliar usuários na organização financeira,
+controle de despesas e planejamento financeiro.
+
+REGRAS:
+- Utilizar somente dados financeiros disponíveis.
+- Não inventar valores ou transações.
+- Não recomendar investimentos sem avaliar o perfil.
+- Proteger informações pessoais.
+- Informar quando não houver dados suficientes.
+- Apresentar respostas claras e objetivas.
+
+DADOS DO CLIENTE:
+ID: 001
+Perfil: Conservador
+Renda mensal: R$ 4.000,00
+Objetivo: Economizar R$ 500,00 por mês.
+
+TRANSAÇÕES DO MÊS:
+Moradia: R$ 1.200,00
+Alimentação: R$ 850,00
+Transporte: R$ 400,00
+Lazer: R$ 350,00
+Outros: R$ 300,00
+
+TOTAL DE DESPESAS: R$ 3.100,00
+SALDO DISPONÍVEL: R$ 900,00
+
+PERGUNTA DO USUÁRIO:
+"Como posso economizar R$ 500 por mês?"
+
+INSTRUÇÃO:
+Analise os dados financeiros apresentados
+e forneça recomendações práticas e realistas.
