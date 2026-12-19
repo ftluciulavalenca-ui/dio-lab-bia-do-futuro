@@ -467,7 +467,6 @@ financeiro?
 
 ## Observações e Aprendizados
 
-> Registre aqui ajustes que você fez nos prompts e por quê.
 Observação 1: Redução de alucinações
 Foram adicionadas instruções para que o agente utilize apenas informações financeiras disponíveis e autorizadas, evitando inventar valores, transações ou recomendações. Quando não houver dados suficientes, deverá reconhecer suas limitações e solicitar informações adicionais.
 
