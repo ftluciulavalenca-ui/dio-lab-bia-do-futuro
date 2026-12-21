@@ -64,5 +64,5 @@ E o Edu nasceu com esse propósito: ajudar as pessoas a entender melhor seu dinh
 ---
 
 ## Link do Vídeo
-
+https://canva.link/9wl4gjo0fa950yy
 
